@@ -1,36 +1,6 @@
 {
-  "actualizado": "2026-11-28T07:09:00+01:00",
+  "actualizado": "2026-11-29T07:30:00+01:00",
   "eventos": [
-    {
-      "id": "2026-11-21-belen-aguilera",
-      "titulo": "Belén Aguilera",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-21",
-      "lugar": "Teatro Carrión",
-      "descripcion": "Concierto de Belén Aguilera.",
-      "url": "https://www.laganzua.net/conciertos/valladolid/2026",
-      "anadido": "2026-10-01"
-    },
-    {
-      "id": "2026-11-21-fyahbwoy",
-      "titulo": "Fyahbwoy",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-21",
-      "lugar": "Sala Porta Caeli",
-      "descripcion": "Concierto de Fyahbwoy.",
-      "url": "https://www.laganzua.net/conciertos/valladolid/2026",
-      "anadido": "2026-10-01"
-    },
-    {
-      "id": "2026-11-21-anabel-lee",
-      "titulo": "Anabel Lee",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-21",
-      "lugar": "Sala El Desierto Rojo",
-      "descripcion": "Concierto de Anabel Lee.",
-      "url": "https://www.laganzua.net/conciertos/valladolid/2026",
-      "anadido": "2026-10-01"
-    },
     {
       "id": "2026-09-03-altacalle-apertura",
       "titulo": "AltaCalle abre junto al Mercado del Val",
@@ -95,18 +65,6 @@
       "descripcion": "Tienda de producto local de empresas rurales lideradas por mujeres: vinos, lácteos, miel, dulces y artesanía alimentaria.",
       "url": "https://www.tribunavalladolid.com/noticias/459588/manos-de-mujer-abre-sus-puertas-en-pleno-centro-de-valladolid-para-poner-en-valor-el-producto-local",
       "anadido": "2026-10-01"
-    },
-    {
-      "id": "2026-11-21-julio-iglesias-experience",
-      "titulo": "Julio Iglesias Experience (Julio Iglesias Jr.)",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-21",
-      "hora": "20:00",
-      "lugar": "Centro Cultural Miguel Delibes",
-      "descripcion": "Julio Iglesias Jr. interpreta los grandes éxitos de su padre. Recomendado a partir de 14 años.",
-      "precio": "40-70 €",
-      "url": "https://www.planomato.com/es/valladolid/p/julio-iglesias-experience-valladolid",
-      "anadido": "2026-10-03"
     },
     {
       "id": "2026-11-02-crematorio-calderon",
@@ -196,16 +154,6 @@
       "descripcion": "Concierto tributo a las bandas sonoras de las películas de Studio Ghibli.",
       "url": "https://teatrocarrion.com/",
       "anadido": "2026-10-06"
-    },
-    {
-      "id": "2026-11-21-siempre-serrat-cervantes",
-      "titulo": "Siempre Serrat, tributo a Joan Manuel Serrat",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-21",
-      "lugar": "Teatro Cervantes",
-      "descripcion": "José Voces, con piano de Miguel Simancas, repasa las canciones más emblemáticas de Serrat inspirándose en la gira Serrat 100x100.",
-      "url": "https://conciertos.club/valladolid/conciertos/121516-siempre-serrat-tributo-a-joan-manuel-serrat",
-      "anadido": "2026-10-07"
     },
     {
       "id": "2026-11-28-rollo-de-siempre-cientocero",
@@ -305,18 +253,6 @@
       "lugar": "Plaza Mayor",
       "descripcion": "Décima edición del mercado de artesanía y alimentación navideño con casetas de oficios tradicionales en la Plaza Mayor. Cierra el 25 de diciembre y el 1 de enero.",
       "url": "https://mercadoartesanalvalladolid.es/",
-      "anadido": "2026-10-15"
-    },
-    {
-      "id": "2026-11-21-noches-de-ortega-borja",
-      "titulo": "Las Noches de Ortega",
-      "categoria": "humor",
-      "fecha_inicio": "2026-11-21",
-      "hora": "20:30",
-      "lugar": "Sala Borja",
-      "descripcion": "Espectáculo de comedia en la Sala Borja.",
-      "precio": "desde 22,69 €",
-      "url": "https://www.taquilla.com/valladolid/sala-borja-valladolid-cp47002",
       "anadido": "2026-10-15"
     },
     {
@@ -791,18 +727,6 @@
       "anadido": "2026-11-11"
     },
     {
-      "id": "2026-11-21-henriko-parquesol",
-      "titulo": "Henriko: malabares y humor",
-      "categoria": "familia",
-      "fecha_inicio": "2026-11-21",
-      "hora": "18:00",
-      "lugar": "Centro Cívico Parquesol",
-      "descripcion": "Espectáculo familiar de malabares y humor del ciclo Menudo fin de semana.",
-      "precio": "Gratis (invitación)",
-      "url": "https://www.valladolid.es/es/temas/donde-estamos/centro-civico-parquesol/actividades",
-      "anadido": "2026-11-12"
-    },
-    {
       "id": "2026-11-28-vamos-a-hacer-el-indio-zona-sur",
       "titulo": "Vamos a hacer el indio (RādhāNīl)",
       "categoria": "familia",
@@ -1036,17 +960,6 @@
       "descripcion": "Feria de creadores y artesanía en el centro comercial Galerías Va, en plena campaña navideña.",
       "url": "https://cultura.valladolid.es/",
       "anadido": "2026-11-20"
-    },
-    {
-      "id": "2026-11-21-uemc-ponferrada",
-      "titulo": "UEMC Baloncesto Valladolid - Clínica Ponferrada",
-      "categoria": "deporte",
-      "fecha_inicio": "2026-11-21",
-      "hora": "19:00",
-      "lugar": "Polideportivo Pisuerga",
-      "descripcion": "Jornada 8 de Segunda FEB del UEMC en casa, recién clasificado para cuartos de la Copa España.",
-      "url": "https://realvalladolidbaloncesto.es/",
-      "anadido": "2026-11-21"
     },
     {
       "id": "2026-12-12-andres-koi-porta-caeli",
@@ -1600,6 +1513,60 @@
       "precio": "Gratis",
       "url": "https://cultura.valladolid.es/eventos/conferencia-los-protagonistas-de-la-controversia-de-valladolid",
       "anadido": "2026-11-28"
+    },
+    {
+      "id": "2026-11-11-la-famiglia-parquesol",
+      "titulo": "La Famiglia se sienta a la mesa (segundo local)",
+      "categoria": "aperturas",
+      "fecha_inicio": "2026-11-11",
+      "lugar": "Calle Adolfo Miaja de la Muela, Parquesol",
+      "descripcion": "Segundo restaurante de la cadena italiana en Valladolid, en una sola planta con capacidad para 160 personas.",
+      "url": "https://www.revistahosteleria.com/texto-diario/mostrar/6086962/famiglia-sienta-mesa-abre-parquesol-segundo-restaurante-valladolid",
+      "anadido": "2026-11-29"
+    },
+    {
+      "id": "2026-11-14-la-serata-parquesol",
+      "titulo": "La Serata, bar de aperitivos a la italiana",
+      "categoria": "aperturas",
+      "fecha_inicio": "2026-11-14",
+      "lugar": "Calle Ciudad de la Habana, Parquesol",
+      "descripcion": "Nuevo bar de Parquesol centrado en el aperitivo italiano y la coctelería de aperitivo.",
+      "url": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261114/mateo-sergio-abren-nuevo-bar-genuinos-aperitivos-italiana-queremos-gente-disfrute-propia-serata-trt/1003744455873_0.html",
+      "anadido": "2026-11-29"
+    },
+    {
+      "id": "2027-01-29-gansos-rosas-bed-of-roses-porta-caeli",
+      "titulo": "Gansos Rosas + Bed of Roses (tributo a Guns N' Roses)",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-29",
+      "hora": "21:00",
+      "precio": "desde 17,53 €",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "Doble tributo al rock centrado en los grandes éxitos de Guns N' Roses.",
+      "url": "https://www.verquehacer.com/valladolid/gansos-rosas-bed-of-roses-valladolid-2027/",
+      "anadido": "2026-11-29"
+    },
+    {
+      "id": "2026-12-19-tardeo-navideno-moss-club",
+      "titulo": "Tardeo Navideño en Moss Club",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-19",
+      "hora": "17:00",
+      "lugar": "Moss Club",
+      "descripcion": "Tardeo navideño con música y ambiente de fiesta antes de cenar.",
+      "url": "https://quedava.com/tardeo-navidad-valladolid/",
+      "anadido": "2026-11-29"
+    },
+    {
+      "id": "2026-12-23-planetario-navidad-museo-ciencia",
+      "titulo": "Planetario en Navidad: ocho propuestas",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-23",
+      "fecha_fin": "2027-01-10",
+      "lugar": "Museo de la Ciencia de Valladolid (Planetario)",
+      "descripcion": "Programación navideña del Planetario con ocho proyecciones distintas para todos los públicos.",
+      "url": "https://ociovalladolid.com/navidad-valladolid-programa/",
+      "anadido": "2026-11-29"
     }
   ]
 }
