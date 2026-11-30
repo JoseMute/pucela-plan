@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T07:30:00+01:00",
+  "actualizado": "2026-11-30T07:30:00+01:00",
   "eventos": [
     {
       "id": "2026-09-03-altacalle-apertura",
@@ -179,28 +179,6 @@
       "anadido": "2026-10-10"
     },
     {
-      "id": "2026-11-21-agua-sucia-calderon",
-      "titulo": "Agua sucia, de Judit Sánchez",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-21",
-      "fecha_fin": "2026-11-22",
-      "lugar": "Teatro Calderón, Sala Delibes",
-      "descripcion": "Obra de Judit Sánchez dirigida por Raúl Escudero, dentro de la temporada 26/27 del Calderón.",
-      "url": "https://tcalderon.com/",
-      "anadido": "2026-10-10"
-    },
-    {
-      "id": "2026-11-18-titize-venetian-dream-calderon",
-      "titulo": "Titizé, a Venetian Dream",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-18",
-      "fecha_fin": "2026-11-22",
-      "lugar": "Teatro Calderón",
-      "descripcion": "Espectáculo de la temporada 26/27 del Teatro Calderón; conviene confirmar horarios y sala en la web del teatro.",
-      "url": "https://cultura.valladolid.es/actualidad/el-teatro-calderon-presenta-su-temporada-2627",
-      "anadido": "2026-10-10"
-    },
-    {
       "id": "2026-11-01-valladolid-jazz",
       "titulo": "Festival Valladolid Jazz",
       "categoria": "conciertos",
@@ -335,17 +313,6 @@
       "anadido": "2026-10-20"
     },
     {
-      "id": "2026-10-14-la-responsura-francesas",
-      "titulo": "La Responsura. Las respuestas de la fe",
-      "categoria": "exposiciones",
-      "fecha_inicio": "2026-10-14",
-      "fecha_fin": "2026-11-22",
-      "lugar": "Sala Municipal de Exposiciones de Las Francesas",
-      "descripcion": "Exposición sobre las distintas respuestas que da la fe a las grandes preguntas, abierta hasta el 22 de noviembre.",
-      "url": "https://cultura.valladolid.es/",
-      "anadido": "2026-10-20"
-    },
-    {
       "id": "2026-12-12-candlelight-queen-beatles",
       "titulo": "Candlelight: Queen vs. The Beatles",
       "categoria": "conciertos",
@@ -377,16 +344,6 @@
       "descripcion": "Adaptación musical de la novela de María Dueñas, con la autora como asesora creativa, que cierra el año en el Calderón.",
       "url": "https://tcalderon.com/",
       "anadido": "2026-10-21"
-    },
-    {
-      "id": "2026-11-22-catherine-russell-zorrilla",
-      "titulo": "Catherine Russell · Clásicos del jazz",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-22",
-      "lugar": "Teatro Zorrilla, Plaza Mayor 9",
-      "descripcion": "La cantante de jazz Catherine Russell repasa los clásicos del género en el Teatro Zorrilla.",
-      "url": "https://teatrozorrilla.vivaticket.es/",
-      "anadido": "2026-10-22"
     },
     {
       "id": "2026-11-28-jorge-blass-zorrilla",
@@ -554,16 +511,6 @@
       "precio": "desde 15,47 €",
       "url": "https://ociovalladolid.com/espectaculos-en-valladolid/",
       "anadido": "2026-10-30"
-    },
-    {
-      "id": "2026-11-22-carrera-poligono-san-cristobal",
-      "titulo": "Carrera Polígono San Cristóbal",
-      "categoria": "deporte",
-      "fecha_inicio": "2026-11-22",
-      "lugar": "Polígono San Cristóbal, Valladolid",
-      "descripcion": "Carrera popular con recorridos de 5 y 10 km; inscripción a través de valladoliddeporte.es.",
-      "url": "https://trainerday.com/events/es/carrera-poligono-san-cristobal-2026",
-      "anadido": "2026-10-31"
     },
     {
       "id": "2026-12-13-real-valladolid-tenerife",
@@ -1214,18 +1161,6 @@
       "anadido": "2026-11-22"
     },
     {
-      "id": "2026-12-21-duende-por-navidad-plaza-mayor",
-      "titulo": "Duende por Navidad",
-      "categoria": "fiestas",
-      "fecha_inicio": "2026-12-21",
-      "hora": "19:00",
-      "lugar": "Plaza Mayor",
-      "descripcion": "Actuación navideña en la Plaza Mayor dentro del programa Valladolid es Navidad.",
-      "precio": "Gratis",
-      "url": "https://www.valladolidplural.com/valladolid/concierto-villancicos-barrocos-coros-infantiles-experiencias-inmersivas-vivir-navidad-valladolid/20261119183750074363.html",
-      "anadido": "2026-11-22"
-    },
-    {
       "id": "2026-12-23-zagalejos-villancicos",
       "titulo": "Villancicos de la Asociación Cultural Zagalejos",
       "categoria": "fiestas",
@@ -1567,6 +1502,108 @@
       "descripcion": "Programación navideña del Planetario con ocho proyecciones distintas para todos los públicos.",
       "url": "https://ociovalladolid.com/navidad-valladolid-programa/",
       "anadido": "2026-11-29"
+    },
+    {
+      "id": "2026-12-19-zambomba-flamenca-la-antigua",
+      "titulo": "Zambomba flamenca «Navidad con duende»",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-19",
+      "hora": "18:00",
+      "lugar": "Atrio de la Iglesia de La Antigua",
+      "descripcion": "Primera de tres zambombas flamencas gratuitas con Estela Sanz dentro del programa navideño municipal.",
+      "precio": "Gratis",
+      "url": "https://www.valladolidplural.com/valladolid/concierto-villancicos-barrocos-coros-infantiles-experiencias-inmersivas-vivir-navidad-valladolid/20261119183750074363.html",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2026-12-20-zambomba-flamenca-catedral",
+      "titulo": "Zambomba flamenca «Navidad con duende»",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-20",
+      "hora": "19:00",
+      "lugar": "Atrio de la Catedral",
+      "descripcion": "Segunda zambomba flamenca navideña gratuita con Estela Sanz.",
+      "precio": "Gratis",
+      "url": "https://www.valladolidplural.com/valladolid/concierto-villancicos-barrocos-coros-infantiles-experiencias-inmersivas-vivir-navidad-valladolid/20261119183750074363.html",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2026-12-22-zambomba-flamenca-fuente-dorada",
+      "titulo": "Zambomba flamenca «Navidad con duende»",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-22",
+      "hora": "19:00",
+      "lugar": "Plaza de la Fuente Dorada",
+      "descripcion": "Tercera zambomba flamenca gratuita del programa Valladolid es Navidad.",
+      "precio": "Gratis",
+      "url": "https://www.valladolidplural.com/valladolid/concierto-villancicos-barrocos-coros-infantiles-experiencias-inmersivas-vivir-navidad-valladolid/20261119183750074363.html",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2026-12-04-villa-encantada-plaza-milenio",
+      "titulo": "Villa Encantada",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-04",
+      "fecha_fin": "2027-01-05",
+      "lugar": "Plaza del Milenio",
+      "descripcion": "Poblado navideño temporal en la Plaza del Milenio con ambientación y actividades para familias.",
+      "url": "https://ociovalladolid.com/villa-encantada-valladolid/",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2026-12-11-belen-casa-zorrilla",
+      "titulo": "Belén en la Casa-Museo de Zorrilla",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-11",
+      "fecha_fin": "2027-01-10",
+      "lugar": "Casa-Museo de Zorrilla",
+      "descripcion": "Belén navideño visitable en la casa-museo del poeta.",
+      "url": "https://www.lavozdemedinadigital.com/2026/11/valladolid-presenta-su-navidad-2026-con-cabalgatas-conciertos-belenes-y-espectaculos-de-luces/",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2026-12-05-jury-experience-cervantes",
+      "titulo": "The Jury Experience: Muerte por IA",
+      "categoria": "escena",
+      "fecha_inicio": "2026-12-05",
+      "lugar": "Teatro Cervantes",
+      "descripcion": "Caso judicial inmersivo de unos 60 minutos en el que el público actúa como jurado (mayores de 12 años). Última jornada de la temporada.",
+      "precio": "desde 20 €",
+      "url": "https://feverup.com/en/valladolid/the-jury-experience",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2026-12-13-cenicienta-sin-filtros-laguna",
+      "titulo": "Cenicienta, un musical sin filtros",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-13",
+      "lugar": "Casa de las Artes, Av. Juan de Austria 3, Laguna de Duero",
+      "descripcion": "Musical inclusivo de 75 minutos con una Cenicienta interpretada por una joven con síndrome de Down.",
+      "url": "https://www.turismocastillayleon.com/es/informacion-viajero/servicios-13c9d/agenda-cultural/cenicienta-musical-filtros-teatro-inclusivo-candileja-4d3d8",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2027-01-08-cascanueces-imperial-zorrilla",
+      "titulo": "El Cascanueces (Imperial Heritage Ballet)",
+      "categoria": "escena",
+      "fecha_inicio": "2027-01-08",
+      "hora": "20:30",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Ballet clásico navideño en el Teatro Zorrilla.",
+      "precio": "desde 42 €",
+      "url": "https://teatrozorrilla.vivaticket.es/",
+      "anadido": "2026-11-30"
+    },
+    {
+      "id": "2027-01-10-princesas-musical-zorrilla",
+      "titulo": "Princesas, el musical",
+      "categoria": "familia",
+      "fecha_inicio": "2027-01-10",
+      "hora": "12:30",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Musical familiar con canciones de princesas, en sesión de domingo.",
+      "url": "https://teatrozorrilla.vivaticket.es/",
+      "anadido": "2026-11-30"
     }
   ]
 }
