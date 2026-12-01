@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T07:30:00+01:00",
+  "actualizado": "2026-12-01T07:20:00+01:00",
   "eventos": [
     {
       "id": "2026-09-03-altacalle-apertura",
@@ -122,17 +122,6 @@
       "descripcion": "Concierto del grupo Levitants en Valladolid durante las fiestas navideñas.",
       "url": "https://www.laganzua.net/conciertos/valladolid/2026",
       "anadido": "2026-10-04"
-    },
-    {
-      "id": "2026-11-22-hijo-comica-calderon",
-      "titulo": "El hijo de la cómica · José Sacristán",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-22",
-      "fecha_fin": "2026-11-23",
-      "lugar": "Teatro Calderón",
-      "descripcion": "José Sacristán versiona e interpreta textos de «El tiempo amarillo» de Fernando Fernán-Gómez.",
-      "url": "https://tcalderon.com/temporada/",
-      "anadido": "2026-10-06"
     },
     {
       "id": "2026-11-26-hijos-joaquin-diaz",
@@ -1604,6 +1593,17 @@
       "descripcion": "Musical familiar con canciones de princesas, en sesión de domingo.",
       "url": "https://teatrozorrilla.vivaticket.es/",
       "anadido": "2026-11-30"
+    },
+    {
+      "id": "2027-01-05-cabalgata-reyes-valladolid",
+      "titulo": "Cabalgata de Reyes Magos",
+      "categoria": "fiestas",
+      "fecha_inicio": "2027-01-05",
+      "lugar": "Paseo de Filipinos a Plaza Mayor",
+      "descripcion": "Desfile tradicional de los Reyes Magos por el centro de Valladolid; el recorrido habitual termina en la Plaza Mayor (horario por confirmar).",
+      "precio": "Gratis",
+      "url": "https://ociovalladolid.com/cabalgata-reyes-valladolid/",
+      "anadido": "2026-12-01"
     }
   ]
 }
