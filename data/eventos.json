@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T07:20:00+01:00",
+  "actualizado": "2026-12-02T07:30:00+01:00",
   "eventos": [
     {
       "id": "2026-09-03-altacalle-apertura",
@@ -392,14 +392,15 @@
     },
     {
       "id": "2026-12-05-mikkey-dee-lava",
-      "titulo": "Mikkey Dee & Friends + Newtron + Rafa Basa DJ",
+      "titulo": "Mikkey Dee & Friends + Dünedain",
       "categoria": "conciertos",
       "fecha_inicio": "2026-12-05",
       "lugar": "LAVA (Laboratorio de las Artes de Valladolid)",
-      "descripcion": "El batería de Motörhead y Scorpions se sube al escenario del LAVA con amigos, teloneros y sesión de DJ.",
+      "descripcion": "El batería de Motörhead y Scorpions actúa en el LAVA con amigos, junto a Dünedain y sesión de DJ.",
       "precio": "desde 35 €",
       "url": "https://conciertos.club/valladolid/conciertos/126426-mikkey-dee-friends-newtron-rafa-basa-dj",
-      "anadido": "2026-10-27"
+      "anadido": "2026-10-27",
+      "hora": "21:30"
     },
     {
       "id": "2026-12-27-el-nido-carrion",
@@ -1604,6 +1605,74 @@
       "precio": "Gratis",
       "url": "https://ociovalladolid.com/cabalgata-reyes-valladolid/",
       "anadido": "2026-12-01"
+    },
+    {
+      "id": "2026-12-04-alex-fernandez-zorrilla",
+      "titulo": "Álex Fernández: Voz de mi sangre Tour",
+      "categoria": "conciertos",
+      "fecha_inicio": "2026-12-04",
+      "hora": "20:30",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Gira de Álex Fernández con su repertorio «Voz de mi sangre».",
+      "precio": "desde 32 €",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-02"
+    },
+    {
+      "id": "2026-12-04-daniel-higienico-cafe-teatro",
+      "titulo": "Daniel Higiénico",
+      "categoria": "humor",
+      "fecha_inicio": "2026-12-04",
+      "hora": "22:00",
+      "lugar": "Café Teatro",
+      "descripcion": "Noche de humor con Daniel Higiénico en el Café Teatro.",
+      "url": "https://www.hoyvalladolid.app/",
+      "anadido": "2026-12-02"
+    },
+    {
+      "id": "2026-12-05-frozen-tributo-zorrilla",
+      "titulo": "Frozen, tributo musical",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-05",
+      "hora": "17:00",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Espectáculo musical familiar inspirado en Frozen.",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-02"
+    },
+    {
+      "id": "2026-12-06-papa-noel-musical-cervantes",
+      "titulo": "Papá Noel, el musical de la Navidad",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-06",
+      "hora": "12:00",
+      "lugar": "Teatro Cervantes",
+      "descripcion": "Musical navideño para toda la familia.",
+      "url": "https://www.hoyvalladolid.app/",
+      "anadido": "2026-12-02"
+    },
+    {
+      "id": "2026-12-06-buble-christmas-tribute-delibes",
+      "titulo": "Bublé Christmas Tribute",
+      "categoria": "conciertos",
+      "fecha_inicio": "2026-12-06",
+      "hora": "18:30",
+      "lugar": "Centro Cultural Miguel Delibes",
+      "descripcion": "Tributo navideño al repertorio de Michael Bublé.",
+      "precio": "desde 40 €",
+      "url": "https://www.hoyvalladolid.app/",
+      "anadido": "2026-12-02"
+    },
+    {
+      "id": "2027-01-16-candlelight-ley-innata-circulo-recreo",
+      "titulo": "Candlelight: La ley innata",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-16",
+      "hora": "17:00",
+      "lugar": "Círculo de Recreo",
+      "descripcion": "Concierto a la luz de las velas en el Círculo de Recreo.",
+      "url": "https://concerts50.com/spain/valladolid",
+      "anadido": "2026-12-02"
     }
   ]
 }
