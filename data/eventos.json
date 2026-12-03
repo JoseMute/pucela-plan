@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-02T07:30:00+01:00",
+  "actualizado": "2026-12-03T07:30:00+01:00",
   "eventos": [
-    {
-      "id": "2026-09-03-altacalle-apertura",
-      "titulo": "AltaCalle abre junto al Mercado del Val",
-      "categoria": "aperturas",
-      "fecha_inicio": "2026-09-03",
-      "lugar": "Junto al Mercado del Val",
-      "descripcion": "Nuevo restaurante de comida callejera de distintos países con técnicas de alta cocina. Platos de 3,90 a 20 €.",
-      "precio": "3,90 – 20 €",
-      "url": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20260913/vanessa-alex-duenos-nuevo-restaurante-precio-platos-va-euros-trt/1003744378046_0.html",
-      "anadido": "2026-10-01"
-    },
     {
       "id": "2026-10-03-vallatarde-vallanoche",
       "titulo": "Vallatarde y Vallanoche: otoño",
@@ -1673,6 +1662,63 @@
       "descripcion": "Concierto a la luz de las velas en el Círculo de Recreo.",
       "url": "https://concerts50.com/spain/valladolid",
       "anadido": "2026-12-02"
+    },
+    {
+      "id": "2027-02-04-luar-na-lubre-carrion",
+      "titulo": "Luar Na Lubre · 40 aniversario",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-04",
+      "hora": "20:30",
+      "lugar": "Teatro Carrión",
+      "descripcion": "El grupo gallego de folk celebra cuatro décadas con una gira que incluye su disco «Lubre: 40 Aniversario».",
+      "precio": "desde 27 €",
+      "url": "https://www.taquilla.com/valladolid/teatro-carrion-valladolid?t10id=1147",
+      "anadido": "2026-12-03"
+    },
+    {
+      "id": "2027-02-20-los-zigarros-lava",
+      "titulo": "Los Zigarros",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-20",
+      "lugar": "Sala LAVA",
+      "descripcion": "Los valencianos Los Zigarros presentan su rock and roll de guitarras en Valladolid dentro de su gira de 2027.",
+      "precio": "desde 29 €",
+      "url": "https://www.laganzua.net/conciertos/los-zigarros-valladolid-1017174",
+      "anadido": "2026-12-03"
+    },
+    {
+      "id": "2027-02-12-karim-zorrilla",
+      "titulo": "Karim: Todo va a ir bien… o no",
+      "categoria": "humor",
+      "fecha_inicio": "2027-02-12",
+      "hora": "20:30",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Monólogo de humor de Karim; hay una segunda función el 27 de febrero a las 19:00.",
+      "precio": "desde 24 €",
+      "url": "https://www.teatrozorrilla.es/programacion-de-obras/lista/",
+      "anadido": "2026-12-03"
+    },
+    {
+      "id": "2027-02-13-enhumorados-zorrilla",
+      "titulo": "Enhumorados! Concierto especial San Valentín",
+      "categoria": "humor",
+      "fecha_inicio": "2027-02-13",
+      "hora": "20:30",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Concierto con toques de humor para celebrar San Valentín.",
+      "url": "https://www.teatrozorrilla.es/programacion-de-obras/lista/",
+      "anadido": "2026-12-03"
+    },
+    {
+      "id": "2027-01-26-agraria-2027-feria",
+      "titulo": "Agraria 2027",
+      "categoria": "ferias",
+      "fecha_inicio": "2027-01-26",
+      "fecha_fin": "2027-01-29",
+      "lugar": "Feria de Valladolid",
+      "descripcion": "Feria agrícola bienal que ocupa todo el recinto ferial con maquinaria y novedades del sector.",
+      "url": "https://www.agronewscastillayleon.com/agraria-2027-feria-agricola-valladolid",
+      "anadido": "2026-12-03"
     }
   ]
 }
