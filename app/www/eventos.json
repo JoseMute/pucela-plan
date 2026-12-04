@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T07:30:00+01:00",
+  "actualizado": "2026-12-04T07:20:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -113,16 +113,6 @@
       "anadido": "2026-10-04"
     },
     {
-      "id": "2026-11-26-hijos-joaquin-diaz",
-      "titulo": "Los hijos de Joaquín Díaz",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-26",
-      "lugar": "Teatro Calderón",
-      "descripcion": "Concierto homenaje al músico y etnógrafo Joaquín Díaz.",
-      "url": "https://tcalderon.com/temporada/",
-      "anadido": "2026-10-06"
-    },
-    {
       "id": "2026-11-28-veladas-ghibli-carrion",
       "titulo": "Veladas Ghibli · Tributo",
       "categoria": "conciertos",
@@ -209,17 +199,6 @@
       "lugar": "Plaza Mayor",
       "descripcion": "Décima edición del mercado de artesanía y alimentación navideño con casetas de oficios tradicionales en la Plaza Mayor. Cierra el 25 de diciembre y el 1 de enero.",
       "url": "https://mercadoartesanalvalladolid.es/",
-      "anadido": "2026-10-15"
-    },
-    {
-      "id": "2026-11-24-congreso-controversia-valladolid",
-      "titulo": "Congreso internacional de la Controversia de Valladolid",
-      "categoria": "charlas",
-      "fecha_inicio": "2026-11-24",
-      "fecha_fin": "2026-11-26",
-      "lugar": "Valladolid",
-      "descripcion": "Congreso científico internacional dentro de los actos del 475 aniversario de la Controversia de Valladolid.",
-      "url": "https://info.valladolid.es",
       "anadido": "2026-10-15"
     },
     {
@@ -470,17 +449,6 @@
       "anadido": "2026-10-30"
     },
     {
-      "id": "2026-11-26-madama-butterfly-carrion",
-      "titulo": "Madama Butterfly",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-26",
-      "lugar": "Teatro Carrión",
-      "descripcion": "Función de la ópera de Puccini en el Teatro Carrión.",
-      "precio": "desde 30 €",
-      "url": "https://teatrocarrion.com/",
-      "anadido": "2026-10-30"
-    },
-    {
       "id": "2026-12-12-impro-si-impro-no-sala-borja",
       "titulo": "Impro si impro no · Quique Matilla y Fran el Chavo",
       "categoria": "humor",
@@ -596,16 +564,6 @@
       "precio": "22 €",
       "url": "https://elgusanillo.com/ocio/actuaciones/music2.shtm",
       "anadido": "2026-11-04"
-    },
-    {
-      "id": "2026-11-26-encendido-luces-navidad",
-      "titulo": "Encendido de las luces de Navidad",
-      "categoria": "fiestas",
-      "fecha_inicio": "2026-11-26",
-      "lugar": "Centro de Valladolid",
-      "descripcion": "Fecha prevista para el encendido oficial del alumbrado navideño con la nueva iluminación de la ciudad; pendiente de confirmación municipal.",
-      "url": "https://www.valladolidplural.com/valladolid/valladolid-mira-navidad-pleno-verano-asi-sera-nueva-iluminacion-que-encendera-noviembre/20260731112617072008.html",
-      "anadido": "2026-11-05"
     },
     {
       "id": "2026-11-05-ribalta-museo-escultura",
@@ -1719,6 +1677,82 @@
       "descripcion": "Feria agrícola bienal que ocupa todo el recinto ferial con maquinaria y novedades del sector.",
       "url": "https://www.agronewscastillayleon.com/agraria-2027-feria-agricola-valladolid",
       "anadido": "2026-12-03"
+    },
+    {
+      "id": "2027-01-20-impro-valladolid-sala-delibes",
+      "titulo": "Impro Valladolid: partido de improvisación",
+      "categoria": "humor",
+      "fecha_inicio": "2027-01-20",
+      "lugar": "Sala Delibes, Teatro Calderón",
+      "descripcion": "Nuevo partido de la liga de improvisación teatral Impro Valladolid, con equipos que crean escenas en directo a partir de sugerencias del público.",
+      "url": "https://tcalderon.com/",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2027-02-05-otelo-teatro-corsario-calderon",
+      "titulo": "Otelo (Teatro Corsario)",
+      "categoria": "escena",
+      "fecha_inicio": "2027-02-05",
+      "fecha_fin": "2027-02-07",
+      "lugar": "Teatro Calderón",
+      "descripcion": "Estreno absoluto de Otelo, coproducción de Teatro Corsario y el Teatro Calderón.",
+      "url": "https://tcalderon.com/",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2027-02-05-solitos-azar-teatro-delibes",
+      "titulo": "Solitos (Azar Teatro)",
+      "categoria": "escena",
+      "fecha_inicio": "2027-02-05",
+      "fecha_fin": "2027-02-07",
+      "lugar": "Sala Delibes, Teatro Calderón",
+      "descripcion": "Montaje de Azar Teatro en la Sala Delibes; entradas a precio único a la venta desde el 7 de enero.",
+      "precio": "12 €",
+      "url": "https://cultura.valladolid.es/eventos/solitos",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2026-12-20-mercado-arte-navidad-plaza-espana",
+      "titulo": "Mercado del Arte en Navidad",
+      "categoria": "ferias",
+      "fecha_inicio": "2026-12-20",
+      "lugar": "Plaza de España",
+      "descripcion": "Mercadillo de arte navideño organizado por la Unión Artística Vallisoletana, de 11:00 a 14:00 h.",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-belen-palacio-pimentel",
+      "titulo": "Belén de la Antigua Ciudad del Cairo",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-03",
+      "fecha_fin": "2027-01-06",
+      "lugar": "Palacio de Pimentel (Diputación)",
+      "descripcion": "Belén monumental inspirado en la antigua ciudad del Cairo, expuesto durante las fiestas navideñas.",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2026-12-09-expo-carlota-dulin-espacios-joven-sur",
+      "titulo": "Exposición de Carlota Dulín en Espacios Joven Sur",
+      "categoria": "exposiciones",
+      "fecha_inicio": "2026-12-09",
+      "fecha_fin": "2027-01-09",
+      "lugar": "Espacios Joven Sur",
+      "descripcion": "Muestra de la artista Carlota Dulín en el espacio joven municipal del sur de la ciudad.",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-04"
+    },
+    {
+      "id": "2026-12-31-campanadas-plaza-mayor",
+      "titulo": "Campanadas de Nochevieja en la Plaza Mayor",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-31",
+      "lugar": "Plaza Mayor",
+      "descripcion": "Recibimiento de 2027 con las campanadas del reloj de la Casa Consistorial a las 00:00.",
+      "precio": "Gratis",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-04"
     }
   ]
 }
