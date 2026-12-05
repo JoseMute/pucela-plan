@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T07:20:00+01:00",
+  "actualizado": "2026-12-05T07:30:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -32,17 +32,6 @@
       "lugar": "Museo de la Ciencia",
       "descripcion": "Unas 200 planchas cuentan la historia de este objeto, desde Egipto y Roma hasta las eléctricas.",
       "url": "https://www.museocienciavalladolid.es/exposiciones-temporales/",
-      "anadido": "2026-10-01"
-    },
-    {
-      "id": "2026-09-01-shakti-casa-india",
-      "titulo": "Shakti. Energía creadora femenina",
-      "categoria": "exposiciones",
-      "fecha_inicio": "2026-09-01",
-      "fecha_fin": "2026-11-27",
-      "lugar": "Casa de la India",
-      "descripcion": "Arte contemporáneo de mujeres artistas de la India.",
-      "url": "https://www.casadelaindia.org/la-casa-de-la-india-inaugura-en-valladolid-la-exposicion-shakti-energia-creadora-femenina-una-muestra-del-arte-contemporaneo-realizado-por-mujeres-de-la-india/",
       "anadido": "2026-10-01"
     },
     {
@@ -145,17 +134,6 @@
       "precio": "Gratis",
       "url": "https://www.tribunavalladolid.com/noticias/462081/de-balenciaga-a-pertegaz-valladolid-acoge-una-exposicion-gratuita-sobre-la-moda-espanola",
       "anadido": "2026-10-10"
-    },
-    {
-      "id": "2026-11-01-valladolid-jazz",
-      "titulo": "Festival Valladolid Jazz",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-06",
-      "fecha_fin": "2026-11-27",
-      "lugar": "LAVA (Sala Concha Velasco)",
-      "descripcion": "21ª edición del festival con ocho conciertos de jazz internacional y regional en la Sala Concha Velasco del LAVA, los viernes del 6 al 27 de noviembre.",
-      "url": "https://www.festivalesdeespana.com/festival/festival-de-jazz-de-valladolid-valladolid-jazz-valladolid",
-      "anadido": "2026-10-11"
     },
     {
       "id": "2026-12-19-candlelight-clasicos-navidad",
@@ -435,18 +413,6 @@
       "precio": "Gratis",
       "url": "https://www.valladolid.es/en/ciudad/deportes/utilidad/noticias/exposicion-13-centros-civicos-ciudad-repasara-momentos-icon",
       "anadido": "2026-10-28"
-    },
-    {
-      "id": "2026-11-27-disfrutona-eva-soriano-carrion",
-      "titulo": "Disfrutona · Eva Soriano",
-      "categoria": "humor",
-      "fecha_inicio": "2026-11-27",
-      "hora": "21:00",
-      "lugar": "Teatro Carrión",
-      "descripcion": "La humorista Eva Soriano presenta su monólogo en el Teatro Carrión.",
-      "precio": "desde 27 €",
-      "url": "https://teatrocarrion.com/",
-      "anadido": "2026-10-30"
     },
     {
       "id": "2026-12-12-impro-si-impro-no-sala-borja",
@@ -1753,6 +1719,65 @@
       "precio": "Gratis",
       "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
       "anadido": "2026-12-04"
+    },
+    {
+      "id": "2027-01-16-tinder-sorpresa-zorrilla",
+      "titulo": "Tinder sorpresa",
+      "categoria": "humor",
+      "fecha_inicio": "2027-01-16",
+      "hora": "20:00",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Monólogo de humor sobre las citas y el amor en la era de las apps.",
+      "precio": "desde 20 €",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-05"
+    },
+    {
+      "id": "2027-01-22-defreds-redry-zorrilla",
+      "titulo": "Recital con Defreds & Redry",
+      "categoria": "humor",
+      "fecha_inicio": "2027-01-22",
+      "hora": "21:00",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Espectáculo de monólogos y humor a cargo de Defreds y Redry.",
+      "precio": "desde 20 €",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-05"
+    },
+    {
+      "id": "2027-01-23-mienteme-zorrilla",
+      "titulo": "Miénteme, la verdad nunca fue tan divertida",
+      "categoria": "escena",
+      "fecha_inicio": "2027-01-23",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Función teatral en clave de comedia en el Teatro Zorrilla.",
+      "precio": "desde 26 €",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-05"
+    },
+    {
+      "id": "2027-01-29-en-mi-cabeza-sonaba-mejor-zorrilla",
+      "titulo": "En mi cabeza sonaba mejor",
+      "categoria": "humor",
+      "fecha_inicio": "2027-01-29",
+      "hora": "20:00",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Monólogo cómico sobre las situaciones que salen peor de lo planeado.",
+      "precio": "desde 20 €",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-05"
+    },
+    {
+      "id": "2027-01-31-canada-zorrilla",
+      "titulo": "Canadá",
+      "categoria": "escena",
+      "fecha_inicio": "2027-01-31",
+      "hora": "19:00",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Comedia teatral en el Teatro Zorrilla.",
+      "precio": "desde 24 €",
+      "url": "https://teatrozorrilla.es/",
+      "anadido": "2026-12-05"
     }
   ]
 }
