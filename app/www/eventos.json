@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T07:30:00+01:00",
+  "actualizado": "2026-12-06T07:20:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -102,28 +102,6 @@
       "anadido": "2026-10-04"
     },
     {
-      "id": "2026-11-28-veladas-ghibli-carrion",
-      "titulo": "Veladas Ghibli · Tributo",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-28",
-      "hora": "20:30",
-      "lugar": "Teatro Carrión",
-      "descripcion": "Concierto tributo a las bandas sonoras de las películas de Studio Ghibli.",
-      "url": "https://teatrocarrion.com/",
-      "anadido": "2026-10-06"
-    },
-    {
-      "id": "2026-11-28-rollo-de-siempre-cientocero",
-      "titulo": "Festival El Rollo de Siempre",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-28",
-      "hora": "20:00",
-      "lugar": "Sala Cientocero",
-      "descripcion": "Festival con tributos a Extremoduro y Platero y Tú / Fito.",
-      "url": "https://www.viralagenda.com/es/castilla-y-leon/valladolid/valladolid-y-campina-del-pisuerga/concerts",
-      "anadido": "2026-10-08"
-    },
-    {
       "id": "2026-10-11-balenciaga-pertegaz-pasion",
       "titulo": "De Balenciaga a Pertegaz: la moda española",
       "categoria": "exposiciones",
@@ -188,19 +166,6 @@
       "lugar": "Museo Patio Herreriano (salas 3, 4 y 5)",
       "descripcion": "Muestra del artista Miquel Mont en el Patio Herreriano, junto a «Zonas grises» en las salas 1 y 2.",
       "url": "https://museoph.org/pagina/exposiciones",
-      "anadido": "2026-10-15"
-    },
-    {
-      "id": "2026-10-17-rios-de-luz-ruta-teatralizada",
-      "titulo": "Ríos de Luz: ruta teatralizada",
-      "categoria": "visitas",
-      "fecha_inicio": "2026-10-17",
-      "fecha_fin": "2026-11-28",
-      "hora": "20:30",
-      "lugar": "Salida Oficina de Turismo, Acera de Recoletos",
-      "descripcion": "Ruta teatralizada por la ciudad todos los sábados; en noviembre empieza a las 20:00.",
-      "precio": "10 €",
-      "url": "https://info.valladolid.es/en/-/rutas-teatralizadas-y-visitas-guiadas-valladolid-a-tu-medida",
       "anadido": "2026-10-15"
     },
     {
@@ -281,16 +246,6 @@
       "anadido": "2026-10-21"
     },
     {
-      "id": "2026-11-28-jorge-blass-zorrilla",
-      "titulo": "La magia de Jorge Blass",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-28",
-      "lugar": "Teatro Zorrilla, Plaza Mayor 9",
-      "descripcion": "Espectáculo de magia del ilusionista Jorge Blass en el Teatro Zorrilla.",
-      "url": "https://teatrozorrilla.vivaticket.es/",
-      "anadido": "2026-10-22"
-    },
-    {
       "id": "2026-11-29-impro-show-zorrilla",
       "titulo": "Impro Show",
       "categoria": "humor",
@@ -367,16 +322,6 @@
       "lugar": "Teatro Carrión",
       "descripcion": "Espectáculo navideño de Raya Real que mezcla flamenco, villancicos y zambombas en un concierto de unos noventa minutos.",
       "url": "https://conciertos.club/valladolid/conciertos/128892-raya-real",
-      "anadido": "2026-10-28"
-    },
-    {
-      "id": "2026-11-28-el-chojin-porta-caeli",
-      "titulo": "El Chojin: Gira Balance",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-28",
-      "lugar": "Sala Porta Caeli, C/ Mariano de los Cobos, 1",
-      "descripcion": "El rapero madrileño El Chojin repasa su trayectoria en la gira Balance.",
-      "url": "https://www.taquilla.com/valladolid/sala-porta-caeli-valladolid",
       "anadido": "2026-10-28"
     },
     {
@@ -575,18 +520,6 @@
       "precio": "desde 28 €",
       "url": "https://www.laganzua.net/conciertos/jeanette-arroyo-de-la-encomienda-1018099",
       "anadido": "2026-11-11"
-    },
-    {
-      "id": "2026-11-28-vamos-a-hacer-el-indio-zona-sur",
-      "titulo": "Vamos a hacer el indio (RādhāNīl)",
-      "categoria": "familia",
-      "fecha_inicio": "2026-11-28",
-      "hora": "12:00",
-      "lugar": "Centro Cívico Zona Sur",
-      "descripcion": "Función infantil del ciclo Menudo fin de semana.",
-      "precio": "Gratis (invitación)",
-      "url": "https://www.valladolid.es/es/temas/donde-estamos/centro-civico-zona-sur/actividades",
-      "anadido": "2026-11-12"
     },
     {
       "id": "2026-11-17-expo-cristina-duenas-zona-sur",
@@ -1052,18 +985,6 @@
       "anadido": "2026-11-22"
     },
     {
-      "id": "2026-11-28-belako-desierto-rojo",
-      "titulo": "Belako en el Desierto Rojo",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-28",
-      "hora": "20:30",
-      "lugar": "El Desierto Rojo",
-      "descripcion": "Concierto de Belako dentro del ciclo Directos Vibra Mahou 2026.",
-      "precio": "16,50 €",
-      "url": "https://conciertos.club/artistas/belako",
-      "anadido": "2026-11-22"
-    },
-    {
       "id": "2026-12-23-zagalejos-villancicos",
       "titulo": "Villancicos de la Asociación Cultural Zagalejos",
       "categoria": "fiestas",
@@ -1205,16 +1126,6 @@
       "lugar": "Plaza de Toros de Valladolid",
       "descripcion": "Espectáculo navideño para toda la familia en la Plaza de Toros, con sesiones desde el 28 de noviembre. Consulta la taquilla para sesiones y disponibilidad.",
       "url": "https://www.taquilla.com/actividades/valladolid",
-      "anadido": "2026-11-24"
-    },
-    {
-      "id": "2026-11-28-duque-calderon",
-      "titulo": "Duque en concierto",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-11-28",
-      "lugar": "Teatro Calderón",
-      "descripcion": "Concierto de pop-rock/indie de Duque en Valladolid. Conviene confirmar hora y entradas en la taquilla del teatro.",
-      "url": "https://conciertos.club/valladolid/conciertos/129965-duque",
       "anadido": "2026-11-24"
     },
     {
@@ -1778,6 +1689,27 @@
       "precio": "desde 24 €",
       "url": "https://teatrozorrilla.es/",
       "anadido": "2026-12-05"
+    },
+    {
+      "id": "2026-12-21-duende-por-navidad",
+      "titulo": "Duende por Navidad",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-21",
+      "hora": "19:00",
+      "lugar": "Valladolid (programa municipal de Navidad)",
+      "descripcion": "Espectáculo navideño de danza, folklore, villancicos y flamenco dentro de la programación municipal de Navidad.",
+      "url": "https://cultura.valladolid.es/programas-y-ciclos/navidad",
+      "anadido": "2026-12-06"
+    },
+    {
+      "id": "2026-12-26-villancicos-junto-al-belen",
+      "titulo": "Villancicos junto al belén",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-26",
+      "lugar": "Plaza Mayor",
+      "descripcion": "Actuación de villancicos junto al belén monumental de la Plaza Mayor, dentro del programa municipal de Navidad.",
+      "url": "https://cultura.valladolid.es/programas-y-ciclos/navidad",
+      "anadido": "2026-12-06"
     }
   ]
 }
