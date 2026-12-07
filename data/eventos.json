@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T07:20:00+01:00",
+  "actualizado": "2026-12-07T07:30:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -11,16 +11,6 @@
       "descripcion": "170 actividades gratis para jóvenes: paintball, escape rooms, realidad virtual, rutas de fantasmas, subida a la torre de la catedral, planetario, talleres de DJ y fotografía. Inscripción en vallanoche.es.",
       "precio": "Gratis",
       "url": "https://www.valladolidplural.com/valladolid/plan-otono-valladolid-prepara-170-actividades-gratis-jovenes-novedades-deporte-ocio-digital/20260930142710073118.html",
-      "anadido": "2026-10-01"
-    },
-    {
-      "id": "2026-11-29-real-valladolid-real-sociedad-b",
-      "titulo": "Real Valladolid – Real Sociedad B",
-      "categoria": "deporte",
-      "fecha_inicio": "2026-11-29",
-      "lugar": "Estadio José Zorrilla",
-      "descripcion": "Jornada 16 de LaLiga Hypermotion. Día y hora pendientes de confirmar.",
-      "url": "https://www.tribunavalladolid.com/noticias/450473/consulta-el-calendario-completo-del-real-valladolid-en-la-liga-hypermotion-2026-2027",
       "anadido": "2026-10-01"
     },
     {
@@ -64,18 +54,6 @@
       "lugar": "Centros cívicos y Teatro Calderón",
       "descripcion": "Una semana de humor y magia en ocho centros cívicos de la ciudad, con entrada gratuita (se reparte desde el 11 de noviembre), y dos galas en el Calderón.",
       "precio": "Gratis en centros cívicos",
-      "url": "https://www.ideva.es/eventos-festivalhumor-misionvalladolid",
-      "anadido": "2026-10-04"
-    },
-    {
-      "id": "2026-11-29-gala-magia-humor-calderon",
-      "titulo": "Gran Gala de Magia y Humor",
-      "categoria": "humor",
-      "fecha_inicio": "2026-11-29",
-      "hora": "20:00",
-      "lugar": "Teatro Calderón",
-      "descripcion": "Gala con Gele Rodrigo, Paco Herrero y Nano Arranz dentro del Festival del Humor y la Magia.",
-      "precio": "15 €",
       "url": "https://www.ideva.es/eventos-festivalhumor-misionvalladolid",
       "anadido": "2026-10-04"
     },
@@ -244,40 +222,6 @@
       "descripcion": "Adaptación musical de la novela de María Dueñas, con la autora como asesora creativa, que cierra el año en el Calderón.",
       "url": "https://tcalderon.com/",
       "anadido": "2026-10-21"
-    },
-    {
-      "id": "2026-11-29-impro-show-zorrilla",
-      "titulo": "Impro Show",
-      "categoria": "humor",
-      "fecha_inicio": "2026-11-29",
-      "lugar": "Teatro Zorrilla, Plaza Mayor 9",
-      "descripcion": "Espectáculo de humor e improvisación en el Teatro Zorrilla.",
-      "url": "https://teatrozorrilla.vivaticket.es/",
-      "anadido": "2026-10-22"
-    },
-    {
-      "id": "2026-10-25-descubriendo-a-colon",
-      "titulo": "Descubriendo a Colón · visita familiar",
-      "categoria": "visitas",
-      "fecha_inicio": "2026-10-25",
-      "fecha_fin": "2026-11-29",
-      "hora": "11:00",
-      "lugar": "Casa Museo de Colón",
-      "descripcion": "Visita guiada para familias por la historia de Colón, todos los domingos hasta el 29 de noviembre.",
-      "precio": "12 €",
-      "url": "https://es.patronbase.com/_TurismoValladolid/Productions",
-      "anadido": "2026-10-22"
-    },
-    {
-      "id": "2026-11-27-gigante-calderon",
-      "titulo": "Gigante · Josep Maria Mestres",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-27",
-      "fecha_fin": "2026-11-29",
-      "lugar": "Teatro Calderón",
-      "descripcion": "Espectáculo dirigido por Josep Maria Mestres incluido en el abono de temporada del Teatro Calderón.",
-      "url": "https://tcalderon.com/",
-      "anadido": "2026-10-23"
     },
     {
       "id": "2026-12-26-navival-feria",
@@ -929,17 +873,6 @@
       "anadido": "2026-11-21"
     },
     {
-      "id": "2026-11-21-concurso-tartas-queso",
-      "titulo": "V Concurso de Tartas de Queso",
-      "categoria": "gastronomia",
-      "fecha_inicio": "2026-11-21",
-      "fecha_fin": "2026-11-29",
-      "lugar": "36 establecimientos de la provincia",
-      "descripcion": "Quinta edición del concurso, con 36 locales ofreciendo sus tartas de queso hasta el 29 de noviembre.",
-      "url": "https://www.diariodevalladolid.es/valladolid/provincia/261120/288290/que-hacer-este-fin-de-semana-en-valladolid-5-planes-para-desconectar-y-no-aburrirse.html",
-      "anadido": "2026-11-21"
-    },
-    {
       "id": "2026-10-20-expo-gondomar-palacio-villena",
       "titulo": "Tiempos de paz y diplomacia: Diego y Constanza, condes de Gondomar",
       "categoria": "exposiciones",
@@ -1126,17 +1059,6 @@
       "lugar": "Plaza de Toros de Valladolid",
       "descripcion": "Espectáculo navideño para toda la familia en la Plaza de Toros, con sesiones desde el 28 de noviembre. Consulta la taquilla para sesiones y disponibilidad.",
       "url": "https://www.taquilla.com/actividades/valladolid",
-      "anadido": "2026-11-24"
-    },
-    {
-      "id": "2026-11-29-baul-magico-cervantes",
-      "titulo": "El Baúl Mágico · tributo a Disney",
-      "categoria": "familia",
-      "fecha_inicio": "2026-11-29",
-      "hora": "17:00",
-      "lugar": "Teatro Cervantes",
-      "descripcion": "Espectáculo familiar de homenaje a las canciones y personajes de Disney.",
-      "url": "https://quedava.com/eventos/",
       "anadido": "2026-11-24"
     },
     {
@@ -1710,6 +1632,48 @@
       "descripcion": "Actuación de villancicos junto al belén monumental de la Plaza Mayor, dentro del programa municipal de Navidad.",
       "url": "https://cultura.valladolid.es/programas-y-ciclos/navidad",
       "anadido": "2026-12-06"
+    },
+    {
+      "id": "2027-01-08-madre-mia-carrion",
+      "titulo": "Madre Mía",
+      "categoria": "humor",
+      "fecha_inicio": "2027-01-08",
+      "hora": "21:00",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Comedia-monólogo con Ismael Lemais e Isita Díaz en el Teatro Carrión.",
+      "precio": "desde 17,30 €",
+      "url": "https://www.taquilla.com/espectaculos/humor-monologos/valladolid",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "2027-01-08-manu-miguez-cafe-bar-teatro",
+      "titulo": "Manu Miguez",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-08",
+      "lugar": "Café Bar Teatro",
+      "descripcion": "Concierto del cantautor Manu Miguez en el Café Bar Teatro.",
+      "url": "https://www.laganzua.net/conciertos/valladolid",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "2026-12-20-gala-danza-infantil-cupula",
+      "titulo": "VI Gala Benéfica Navideña de Danza Infantil",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-20",
+      "lugar": "Cúpula del Milenio",
+      "descripcion": "Gala solidaria de danza infantil dentro del programa navideño municipal.",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "2027-01-02-torneo-ajedrez-infantil-cupula",
+      "titulo": "XIV Torneo infantil de ajedrez de Navidad",
+      "categoria": "familia",
+      "fecha_inicio": "2027-01-02",
+      "lugar": "Cúpula del Milenio",
+      "descripcion": "Torneo de ajedrez para niños incluido en la programación navideña de la Cúpula del Milenio.",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-07"
     }
   ]
 }
