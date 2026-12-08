@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T07:30:00+01:00",
+  "actualizado": "2026-12-08T07:08:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -43,30 +43,6 @@
       "lugar": "Teatro Calderón (Sala Principal)",
       "descripcion": "Adaptación teatral de la novela de Chirbes sobre la familia Bertomeu y la especulación inmobiliaria, dentro del Abono 7 de la temporada.",
       "url": "https://tcalderon.com/temporada/",
-      "anadido": "2026-10-04"
-    },
-    {
-      "id": "2026-11-24-festival-humor-magia",
-      "titulo": "Festival del Humor y la Magia · Misión Valladolid",
-      "categoria": "humor",
-      "fecha_inicio": "2026-11-24",
-      "fecha_fin": "2026-11-30",
-      "lugar": "Centros cívicos y Teatro Calderón",
-      "descripcion": "Una semana de humor y magia en ocho centros cívicos de la ciudad, con entrada gratuita (se reparte desde el 11 de noviembre), y dos galas en el Calderón.",
-      "precio": "Gratis en centros cívicos",
-      "url": "https://www.ideva.es/eventos-festivalhumor-misionvalladolid",
-      "anadido": "2026-10-04"
-    },
-    {
-      "id": "2026-11-30-gala-humor-calderon",
-      "titulo": "Gala de Humor · Dani Rovira, Iñaki Urrutia y más",
-      "categoria": "humor",
-      "fecha_inicio": "2026-11-30",
-      "hora": "20:00",
-      "lugar": "Teatro Calderón",
-      "descripcion": "Cierre del festival con Iñaki Urrutia, J.J. Vaquero, Arturo González-Campos y Dani Rovira.",
-      "precio": "20-40 €",
-      "url": "https://www.ideva.es/eventos-festivalhumor-misionvalladolid",
       "anadido": "2026-10-04"
     },
     {
@@ -292,18 +268,6 @@
       "precio": "6,5 €"
     },
     {
-      "id": "2026-11-03-expo-momentos-deporte-cc-parquesol",
-      "titulo": "Exposición 'Momentos icónicos del deporte en Valladolid'",
-      "categoria": "exposiciones",
-      "fecha_inicio": "2026-11-03",
-      "fecha_fin": "2026-11-30",
-      "lugar": "Centro Cívico Parquesol",
-      "descripcion": "Muestra itinerante por los centros cívicos que repasa los momentos más recordados del deporte vallisoletano.",
-      "precio": "Gratis",
-      "url": "https://www.valladolid.es/en/ciudad/deportes/utilidad/noticias/exposicion-13-centros-civicos-ciudad-repasara-momentos-icon",
-      "anadido": "2026-10-28"
-    },
-    {
       "id": "2026-12-12-impro-si-impro-no-sala-borja",
       "titulo": "Impro si impro no · Quique Matilla y Fran el Chavo",
       "categoria": "humor",
@@ -464,18 +428,6 @@
       "precio": "desde 28 €",
       "url": "https://www.laganzua.net/conciertos/jeanette-arroyo-de-la-encomienda-1018099",
       "anadido": "2026-11-11"
-    },
-    {
-      "id": "2026-11-17-expo-cristina-duenas-zona-sur",
-      "titulo": "Explorando territorios, de Cristina Dueñas",
-      "categoria": "exposiciones",
-      "fecha_inicio": "2026-11-17",
-      "fecha_fin": "2026-11-30",
-      "lugar": "Centro Cívico Zona Sur",
-      "descripcion": "Muestra de la artista Cristina Dueñas en el centro cívico.",
-      "precio": "Gratis",
-      "url": "https://www.valladolid.es/es/temas/donde-estamos/centro-civico-zona-sur/actividades",
-      "anadido": "2026-11-12"
     },
     {
       "id": "2026-12-03-oscyl-fischer-ibragimova",
@@ -1674,6 +1626,18 @@
       "descripcion": "Torneo de ajedrez para niños incluido en la programación navideña de la Cúpula del Milenio.",
       "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
       "anadido": "2026-12-07"
+    },
+    {
+      "id": "2027-01-08-iberia-sumergida-porta-caeli",
+      "titulo": "Iberia Sumergida (tributo a Héroes del Silencio)",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-08",
+      "hora": "21:30",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "Tributo a Héroes del Silencio dentro de la gira «Los disfrutes que nos quedan 2026-2027», con un repaso a sus grandes canciones.",
+      "precio": "17 €",
+      "url": "https://conciertos.club/valladolid/conciertos/129879-iberia-sumergida-tributo-a-heroes-del-silencio",
+      "anadido": "2026-12-08"
     }
   ]
 }
