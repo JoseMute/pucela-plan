@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T07:08:00+01:00",
+  "actualizado": "2026-12-09T07:30:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -1638,6 +1638,66 @@
       "precio": "17 €",
       "url": "https://conciertos.club/valladolid/conciertos/129879-iberia-sumergida-tributo-a-heroes-del-silencio",
       "anadido": "2026-12-08"
+    },
+    {
+      "id": "2027-02-05-lepoka-porta-caeli",
+      "titulo": "Lépoka",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-05",
+      "hora": "21:00",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "Concierto de la banda Lépoka en la sala Porta Caeli.",
+      "precio": "21 €",
+      "url": "https://www.laganzua.net/conciertos/lepoka-valladolid-1017446",
+      "anadido": "2026-12-09"
+    },
+    {
+      "id": "2027-02-20-delgao-porta-caeli",
+      "titulo": "Delgao",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-20",
+      "hora": "21:00",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "Concierto del artista urbano Delgao en Valladolid.",
+      "precio": "22 €",
+      "url": "https://www.laganzua.net/conciertos/delgao-valladolid-1017609",
+      "anadido": "2026-12-09"
+    },
+    {
+      "id": "2027-02-25-gon-abril-porta-caeli",
+      "titulo": "Gon Abril",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-25",
+      "hora": "21:30",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "Actuación del cantautor Gon Abril en Porta Caeli.",
+      "precio": "16,50 €",
+      "url": "https://www.laganzua.net/conciertos/gon-abril-valladolid-1017861",
+      "anadido": "2026-12-09"
+    },
+    {
+      "id": "2027-02-26-vega-porta-caeli",
+      "titulo": "Vega",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-26",
+      "hora": "21:00",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "La cantautora Vega presenta su directo en Valladolid.",
+      "precio": "desde 33 €",
+      "url": "https://www.laganzua.net/conciertos/vega-valladolid-1018009",
+      "anadido": "2026-12-09"
+    },
+    {
+      "id": "2027-01-16-candlelight-coldplay-imagine-dragons",
+      "titulo": "Candlelight: Coldplay e Imagine Dragons",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-16",
+      "hora": "21:00",
+      "lugar": "Círculo de Recreo",
+      "descripcion": "Cuarteto de cuerda a la luz de las velas con versiones de Coldplay e Imagine Dragons.",
+      "precio": "desde 18 €",
+      "url": "https://feverup.com/es/valladolid/candlelight",
+      "anadido": "2026-12-09"
     }
   ]
 }
