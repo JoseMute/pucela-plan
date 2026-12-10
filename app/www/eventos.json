@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T07:30:00+01:00",
+  "actualizado": "2026-12-10T07:20:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -1698,6 +1698,77 @@
       "precio": "desde 18 €",
       "url": "https://feverup.com/es/valladolid/candlelight",
       "anadido": "2026-12-09"
+    },
+    {
+      "id": "2027-01-30-candlelight-queen-vs-abba-circulo-recreo",
+      "titulo": "Candlelight: Queen vs. ABBA",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-30",
+      "lugar": "Círculo de Recreo",
+      "descripcion": "Concierto a la luz de las velas con un duelo de versiones de Queen y ABBA por un cuarteto de cuerda. Dura unos 60 minutos.",
+      "url": "https://feverup.com/es/valladolid/candlelight",
+      "anadido": "2026-12-10",
+      "precio": "desde 26,50 €"
+    },
+    {
+      "id": "2027-01-09-club-poetas-muertos-calderon",
+      "titulo": "El club de los poetas muertos",
+      "categoria": "escena",
+      "fecha_inicio": "2027-01-09",
+      "lugar": "Teatro Calderón",
+      "descripcion": "Adaptación teatral de la célebre historia del profesor Keating y sus alumnos, en la temporada del Calderón.",
+      "url": "https://tcalderon.com/",
+      "anadido": "2026-12-10"
+    },
+    {
+      "id": "2027-01-08-match-improvisacion-calderon",
+      "titulo": "Match de improvisación",
+      "categoria": "humor",
+      "fecha_inicio": "2027-01-08",
+      "lugar": "Teatro Calderón",
+      "descripcion": "Espectáculo de improvisación teatral en formato de competición entre equipos.",
+      "url": "https://tcalderon.com/",
+      "anadido": "2026-12-10"
+    },
+    {
+      "id": "2027-01-13-bella-durmiente-carrion",
+      "titulo": "La Bella Durmiente",
+      "categoria": "familia",
+      "fecha_inicio": "2027-01-13",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Función de La Bella Durmiente en el Teatro Carrión, apta para ir en familia.",
+      "url": "https://entradas.teatrocarrion.com/",
+      "anadido": "2026-12-10"
+    },
+    {
+      "id": "2027-01-24-mujeres-bajo-la-luna-zorrilla",
+      "titulo": "Mujeres bajo la luna de Lorca",
+      "categoria": "escena",
+      "fecha_inicio": "2027-01-24",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Propuesta escénica inspirada en las mujeres de la obra de Federico García Lorca.",
+      "url": "https://teatrozorrilla.vivaticket.es/",
+      "anadido": "2026-12-10"
+    },
+    {
+      "id": "2027-01-30-ultima-folclorica-zorrilla",
+      "titulo": "La última folclórica",
+      "categoria": "escena",
+      "fecha_inicio": "2027-01-30",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Función teatral sobre el mundo de la copla y el espectáculo, en el Teatro Zorrilla.",
+      "url": "https://teatrozorrilla.vivaticket.es/",
+      "anadido": "2026-12-10"
+    },
+    {
+      "id": "2027-01-16-delirios-espana-zorrilla",
+      "titulo": "Delirios de España (Juan Sanguino)",
+      "categoria": "charlas",
+      "fecha_inicio": "2027-01-16",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Espectáculo del periodista Juan Sanguino que repasa con humor la cultura popular española.",
+      "url": "https://teatrozorrilla.vivaticket.es/",
+      "anadido": "2026-12-10"
     }
   ]
 }
