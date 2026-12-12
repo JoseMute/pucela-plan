@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T07:30:00+01:00",
+  "actualizado": "2026-12-12T07:20:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -1271,29 +1271,6 @@
       "anadido": "2026-12-01"
     },
     {
-      "id": "2026-12-04-alex-fernandez-zorrilla",
-      "titulo": "Álex Fernández: Voz de mi sangre Tour",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-12-04",
-      "hora": "20:30",
-      "lugar": "Teatro Zorrilla",
-      "descripcion": "Gira de Álex Fernández con su repertorio «Voz de mi sangre».",
-      "precio": "desde 32 €",
-      "url": "https://teatrozorrilla.es/",
-      "anadido": "2026-12-02"
-    },
-    {
-      "id": "2026-12-04-daniel-higienico-cafe-teatro",
-      "titulo": "Daniel Higiénico",
-      "categoria": "humor",
-      "fecha_inicio": "2026-12-04",
-      "hora": "22:00",
-      "lugar": "Café Teatro",
-      "descripcion": "Noche de humor con Daniel Higiénico en el Café Teatro.",
-      "url": "https://www.hoyvalladolid.app/",
-      "anadido": "2026-12-02"
-    },
-    {
       "id": "2026-12-05-frozen-tributo-zorrilla",
       "titulo": "Frozen, tributo musical",
       "categoria": "familia",
@@ -1756,6 +1733,40 @@
       "descripcion": "Partido de LaLiga Hypermotion en casa del Real Valladolid frente al AD Ceuta; la hora aún no está confirmada.",
       "url": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-real-valladolid-cf-ad-ceuta-fc-22",
       "anadido": "2026-12-11"
+    },
+    {
+      "id": "2027-01-17-film-symphony-galaxias-delibes",
+      "titulo": "La música de las galaxias · Film Symphony Orchestra",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-01-17",
+      "hora": "18:30",
+      "lugar": "Centro Cultural Miguel Delibes",
+      "descripcion": "Concierto sinfónico con las bandas sonoras de Star Wars y otras sagas galácticas, para celebrar los 50 años de la saga.",
+      "precio": "desde 37 €",
+      "url": "https://filmsymphony.es/en/concierto/valladolid/galaxias/",
+      "anadido": "2026-12-12"
+    },
+    {
+      "id": "2026-12-12-mercado-navidad-salon-vino-granja",
+      "titulo": "Mercado de Navidad y Salón del Vino · Alimentos de Valladolid",
+      "categoria": "ferias",
+      "fecha_inicio": "2026-12-12",
+      "fecha_fin": "2026-12-13",
+      "lugar": "Espacio La Granja y Q-BO (Diputación de Valladolid)",
+      "descripcion": "Mercado con unos 45 expositores de productos de la provincia, degustaciones gratuitas de sopas de ajo y lentejas y salón del vino.",
+      "precio": "Gratis",
+      "url": "https://www.cope.es/emisoras/castilla-y-leon/valladolid-provincia/valladolid/noticias/belenes-vivientes-mercados-conciertos-provincia-valladolid-llena-actividades-navidad-20261209_3490318.html",
+      "anadido": "2026-12-12"
+    },
+    {
+      "id": "2026-10-14-courir-rio-shopping",
+      "titulo": "Courir abre en Río Shopping su primera tienda de Castilla y León",
+      "categoria": "aperturas",
+      "fecha_inicio": "2026-10-14",
+      "lugar": "Centro comercial Río Shopping",
+      "descripcion": "La cadena de zapatillas y moda urbana estrena un local de unos 212 m² en Río Shopping.",
+      "url": "https://lexpress-franchise.com/es/ultimas-noticias/courir-abre-primera-tienda-castilla-y-leon/",
+      "anadido": "2026-12-12"
     }
   ]
 }
