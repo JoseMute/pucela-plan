@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T07:20:00+01:00",
+  "actualizado": "2026-12-13T07:30:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -33,17 +33,6 @@
       "descripcion": "Tienda de producto local de empresas rurales lideradas por mujeres: vinos, lácteos, miel, dulces y artesanía alimentaria.",
       "url": "https://www.tribunavalladolid.com/noticias/459588/manos-de-mujer-abre-sus-puertas-en-pleno-centro-de-valladolid-para-poner-en-valor-el-producto-local",
       "anadido": "2026-10-01"
-    },
-    {
-      "id": "2026-11-02-crematorio-calderon",
-      "titulo": "Crematorio · Rafael Chirbes",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-02",
-      "fecha_fin": "2026-12-05",
-      "lugar": "Teatro Calderón (Sala Principal)",
-      "descripcion": "Adaptación teatral de la novela de Chirbes sobre la familia Bertomeu y la especulación inmobiliaria, dentro del Abono 7 de la temporada.",
-      "url": "https://tcalderon.com/temporada/",
-      "anadido": "2026-10-04"
     },
     {
       "id": "2026-12-26-levitants-porta-caeli",
@@ -212,18 +201,6 @@
       "anadido": "2026-10-25"
     },
     {
-      "id": "2026-12-05-mikkey-dee-lava",
-      "titulo": "Mikkey Dee & Friends + Dünedain",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-12-05",
-      "lugar": "LAVA (Laboratorio de las Artes de Valladolid)",
-      "descripcion": "El batería de Motörhead y Scorpions actúa en el LAVA con amigos, junto a Dünedain y sesión de DJ.",
-      "precio": "desde 35 €",
-      "url": "https://conciertos.club/valladolid/conciertos/126426-mikkey-dee-friends-newtron-rafa-basa-dj",
-      "anadido": "2026-10-27",
-      "hora": "21:30"
-    },
-    {
       "id": "2026-12-27-el-nido-carrion",
       "titulo": "El Nido: Última ronda de La Constancia",
       "categoria": "conciertos",
@@ -233,18 +210,6 @@
       "precio": "16,20 € anticipada",
       "url": "https://www.laganzua.net/conciertos/el-nido-barcelona-1017697",
       "anadido": "2026-10-27"
-    },
-    {
-      "id": "2026-11-27-festival-magia-vive-imposible-carrion",
-      "titulo": "Festival Mundial de Magia: ¡Vive lo imposible!",
-      "categoria": "escena",
-      "fecha_inicio": "2026-11-27",
-      "fecha_fin": "2026-12-05",
-      "lugar": "Teatro Carrión",
-      "descripcion": "Espectáculo de magia con ilusionistas internacionales que recorre varias fechas en el Carrión.",
-      "precio": "desde 29,30 €",
-      "url": "https://www.taquilla.com/espectaculos/magia/valladolid",
-      "anadido": "2026-10-28"
     },
     {
       "id": "2026-12-26-pucela-sansil",
@@ -905,16 +870,6 @@
       "anadido": "2026-11-22"
     },
     {
-      "id": "2026-12-05-uemc-tres-cantos",
-      "titulo": "UEMC Valladolid - CB Tres Cantos",
-      "categoria": "deporte",
-      "fecha_inicio": "2026-12-05",
-      "lugar": "Polideportivo Pisuerga",
-      "descripcion": "Jornada 10 de Segunda FEB en casa del UEMC Valladolid.",
-      "url": "https://cbcvalladolid.com/",
-      "anadido": "2026-11-22"
-    },
-    {
       "id": "2026-12-16-copa-espana-uemc-cantabria",
       "titulo": "Copa de España: UEMC Valladolid - Grupo Alega Cantabria",
       "categoria": "deporte",
@@ -1216,17 +1171,6 @@
       "anadido": "2026-11-30"
     },
     {
-      "id": "2026-12-05-jury-experience-cervantes",
-      "titulo": "The Jury Experience: Muerte por IA",
-      "categoria": "escena",
-      "fecha_inicio": "2026-12-05",
-      "lugar": "Teatro Cervantes",
-      "descripcion": "Caso judicial inmersivo de unos 60 minutos en el que el público actúa como jurado (mayores de 12 años). Última jornada de la temporada.",
-      "precio": "desde 20 €",
-      "url": "https://feverup.com/en/valladolid/the-jury-experience",
-      "anadido": "2026-11-30"
-    },
-    {
       "id": "2026-12-13-cenicienta-sin-filtros-laguna",
       "titulo": "Cenicienta, un musical sin filtros",
       "categoria": "familia",
@@ -1269,17 +1213,6 @@
       "precio": "Gratis",
       "url": "https://ociovalladolid.com/cabalgata-reyes-valladolid/",
       "anadido": "2026-12-01"
-    },
-    {
-      "id": "2026-12-05-frozen-tributo-zorrilla",
-      "titulo": "Frozen, tributo musical",
-      "categoria": "familia",
-      "fecha_inicio": "2026-12-05",
-      "hora": "17:00",
-      "lugar": "Teatro Zorrilla",
-      "descripcion": "Espectáculo musical familiar inspirado en Frozen.",
-      "url": "https://teatrozorrilla.es/",
-      "anadido": "2026-12-02"
     },
     {
       "id": "2026-12-06-papa-noel-musical-cervantes",
@@ -1767,6 +1700,124 @@
       "descripcion": "La cadena de zapatillas y moda urbana estrena un local de unos 212 m² en Río Shopping.",
       "url": "https://lexpress-franchise.com/es/ultimas-noticias/courir-abre-primera-tienda-castilla-y-leon/",
       "anadido": "2026-12-12"
+    },
+    {
+      "id": "2026-12-18-imbermind-ley-desierto-rojo",
+      "titulo": "Imbermind + Ley",
+      "categoria": "conciertos",
+      "fecha_inicio": "2026-12-18",
+      "hora": "19:30",
+      "lugar": "El Desierto Rojo",
+      "descripcion": "Doble cartel de rock en la sala vallisoletana.",
+      "precio": "22 €",
+      "url": "https://watiosydecibelios.com/",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2026-12-19-ambkor-porta-caeli",
+      "titulo": "Ambkor",
+      "categoria": "conciertos",
+      "fecha_inicio": "2026-12-19",
+      "hora": "20:00",
+      "lugar": "Sala Porta Caeli",
+      "descripcion": "Concierto del grupo Ambkor en la sala Porta Caeli.",
+      "precio": "20-50 €",
+      "url": "https://watiosydecibelios.com/",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2026-12-27-whisky-caravan-desierto-rojo",
+      "titulo": "Whisky Caravan",
+      "categoria": "conciertos",
+      "fecha_inicio": "2026-12-27",
+      "hora": "21:00",
+      "lugar": "El Desierto Rojo",
+      "descripcion": "Rock alternativo en directo para cerrar el año en El Desierto Rojo.",
+      "url": "https://www.laganzua.net/conciertos/valladolid",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2027-02-07-candlelight-disney-carrion",
+      "titulo": "Disney a la luz de las velas",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-07",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Concierto Candlelight con música de las bandas sonoras de Disney.",
+      "url": "https://www.taquilla.com/valladolid/teatro-carrion-valladolid",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2027-02-12-tennessee-carrion",
+      "titulo": "Tennessee. Gira 45 Aniversario",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-12",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Gira del 45 aniversario del grupo Tennessee.",
+      "url": "https://www.taquilla.com/valladolid/teatro-carrion-valladolid",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2027-02-12-la-colmena-calderon",
+      "titulo": "La colmena",
+      "categoria": "escena",
+      "fecha_inicio": "2027-02-12",
+      "fecha_fin": "2027-02-14",
+      "lugar": "Teatro Calderón",
+      "descripcion": "Montaje teatral de la temporada 2026/27 del Calderón.",
+      "url": "https://tcalderon.com/",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2027-02-19-daniel-fez-sala-borja",
+      "titulo": "Daniel Fez",
+      "categoria": "humor",
+      "fecha_inicio": "2027-02-19",
+      "hora": "21:00",
+      "lugar": "Sala Borja",
+      "descripcion": "Espectáculo de humor de Daniel Fez.",
+      "precio": "17,30 €",
+      "url": "https://salaborja.es/category/monologos-comicos/",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2027-02-20-candlelight-bandas-sonoras-carrion",
+      "titulo": "Bandas sonoras a la luz de las velas",
+      "categoria": "conciertos",
+      "fecha_inicio": "2027-02-20",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Concierto Candlelight dedicado a la música de cine.",
+      "url": "https://www.taquilla.com/valladolid/teatro-carrion-valladolid",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2027-02-26-asesinato-orient-express-zorrilla",
+      "titulo": "Asesinato en el Orient Express",
+      "categoria": "escena",
+      "fecha_inicio": "2027-02-26",
+      "lugar": "Teatro Zorrilla",
+      "descripcion": "Adaptación teatral de la novela de misterio de Agatha Christie.",
+      "url": "https://teatrozorrilla.vivaticket.es/",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2026-12-23-talleres-ilustracion-cupula",
+      "titulo": "Talleres de ilustración (Valladolid Ilustrado)",
+      "categoria": "familia",
+      "fecha_inicio": "2026-12-23",
+      "lugar": "Cúpula del Milenio",
+      "descripcion": "Talleres de ilustración para niños de 6 a 11 años (también 28 de diciembre y 3 de enero).",
+      "url": "https://cultura.valladolid.es/sites/default/files/Programa_Navidad_Valladolid_2026-27.pdf",
+      "anadido": "2026-12-13"
+    },
+    {
+      "id": "2026-11-26-reapertura-gadis-fidel-recio",
+      "titulo": "Reapertura de Gadis en Fidel Recio",
+      "categoria": "aperturas",
+      "fecha_inicio": "2026-11-26",
+      "lugar": "Calle Fidel Recio",
+      "descripcion": "El supermercado reabre tras una reforma completa, con 1.900 m² y unos 12.000 productos.",
+      "url": "https://www.elespanol.com/castilla-y-leon/economia/empresas/20261126/gadis-reabre-supermercado-fidel-recio-valladolid-nuevos-trabajadores-m2-productos/1003744473125_0.html",
+      "anadido": "2026-12-13"
     }
   ]
 }
