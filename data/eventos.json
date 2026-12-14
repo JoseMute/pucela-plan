@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T07:30:00+01:00",
+  "actualizado": "2026-12-14T07:15:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -133,16 +133,6 @@
       "descripcion": "Espectáculo de humor en formato monólogo con tres cómicos en el escenario del Teatro Cervantes.",
       "url": "https://eventos.aldeapucela.org/e/2239/luna-olivar-y-vaquero-monologo/",
       "anadido": "2026-10-16"
-    },
-    {
-      "id": "2026-12-06-cantajuego-carrion",
-      "titulo": "CantaJuego · Grupo EnCanto",
-      "categoria": "familia",
-      "fecha_inicio": "2026-12-06",
-      "lugar": "Teatro Carrión",
-      "descripcion": "Espectáculo musical infantil de canciones y juegos para disfrutar en familia.",
-      "url": "https://teatrocarrion.com/cartelera-teatro-carrion.html",
-      "anadido": "2026-10-18"
     },
     {
       "id": "2026-11-14-expo-superheroes-museo-ciencia",
@@ -315,17 +305,6 @@
       "lugar": "Confluencia de Héroes de Alcántara y Zúñiga",
       "descripcion": "La firma de moda y complementos inaugura su nueva tienda en pleno centro de Valladolid.",
       "url": "https://www.tribunavalladolid.com/noticias/463099/carlota-co-ya-tiene-fecha-para-abrir-su-nueva-tienda-en-valladolid",
-      "anadido": "2026-11-04"
-    },
-    {
-      "id": "2026-12-06-reb-velvet-delibes",
-      "titulo": "Reb Velvet Big Band: tributo navideño a Bublé",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-12-06",
-      "lugar": "Auditorio Miguel Delibes",
-      "descripcion": "Big band con repertorio navideño inspirado en Michael Bublé.",
-      "precio": "40-70 €",
-      "url": "https://elgusanillo.com/ocio/actuaciones/music2.shtm",
       "anadido": "2026-11-04"
     },
     {
@@ -619,18 +598,6 @@
       "anadido": "2026-11-21"
     },
     {
-      "id": "2026-12-06-terol-existe-zorrilla",
-      "titulo": "Terol existe",
-      "categoria": "humor",
-      "fecha_inicio": "2026-12-06",
-      "hora": "20:00",
-      "lugar": "Teatro Zorrilla",
-      "descripcion": "Monólogo de humor en el Teatro Zorrilla.",
-      "precio": "desde 20 €",
-      "url": "https://teatrozorrilla.vivaticket.es/",
-      "anadido": "2026-11-21"
-    },
-    {
       "id": "2026-12-12-noticiero-nosoloviernes-zorrilla",
       "titulo": "Noticiero de Nosoloviernes live show",
       "categoria": "humor",
@@ -833,16 +800,6 @@
       "descripcion": "Recital navideño de la Tuna de Derecho en la programación municipal de Navidad.",
       "precio": "Gratis",
       "url": "https://www.cope.es/emisoras/castilla-y-leon/valladolid-provincia/valladolid/noticias/valladolid-despliega-programa-navidad-videomapping-conciertos-inmersivos-actividades-todos-20261119_3478304.html",
-      "anadido": "2026-11-22"
-    },
-    {
-      "id": "2026-12-06-zumbaton-benefico-cupula",
-      "titulo": "Zumbatón benéfico",
-      "categoria": "deporte",
-      "fecha_inicio": "2026-12-06",
-      "lugar": "Cúpula del Milenio",
-      "descripcion": "Sesión solidaria de zumba a favor de la Asociación Española de Cáncer de Mama Metastásico.",
-      "url": "https://www.tribunavalladolid.com/noticias/467244/valladolid-despliega-mas-de-un-mes-de-actividades-para-celebrar-la-navidad",
       "anadido": "2026-11-22"
     },
     {
@@ -1213,29 +1170,6 @@
       "precio": "Gratis",
       "url": "https://ociovalladolid.com/cabalgata-reyes-valladolid/",
       "anadido": "2026-12-01"
-    },
-    {
-      "id": "2026-12-06-papa-noel-musical-cervantes",
-      "titulo": "Papá Noel, el musical de la Navidad",
-      "categoria": "familia",
-      "fecha_inicio": "2026-12-06",
-      "hora": "12:00",
-      "lugar": "Teatro Cervantes",
-      "descripcion": "Musical navideño para toda la familia.",
-      "url": "https://www.hoyvalladolid.app/",
-      "anadido": "2026-12-02"
-    },
-    {
-      "id": "2026-12-06-buble-christmas-tribute-delibes",
-      "titulo": "Bublé Christmas Tribute",
-      "categoria": "conciertos",
-      "fecha_inicio": "2026-12-06",
-      "hora": "18:30",
-      "lugar": "Centro Cultural Miguel Delibes",
-      "descripcion": "Tributo navideño al repertorio de Michael Bublé.",
-      "precio": "desde 40 €",
-      "url": "https://www.hoyvalladolid.app/",
-      "anadido": "2026-12-02"
     },
     {
       "id": "2027-01-16-candlelight-ley-innata-circulo-recreo",
@@ -1818,6 +1752,39 @@
       "descripcion": "El supermercado reabre tras una reforma completa, con 1.900 m² y unos 12.000 productos.",
       "url": "https://www.elespanol.com/castilla-y-leon/economia/empresas/20261126/gadis-reabre-supermercado-fidel-recio-valladolid-nuevos-trabajadores-m2-productos/1003744473125_0.html",
       "anadido": "2026-12-13"
+    },
+    {
+      "id": "2026-12-18-cantos-navidad-reyes-vicente-escudero",
+      "titulo": "Cantos de Navidad y Reyes",
+      "categoria": "conciertos",
+      "fecha_inicio": "2026-12-18",
+      "lugar": "Centro Cívico Bailarín Vicente Escudero",
+      "descripcion": "Concierto navideño con villancicos y cantos tradicionales de Navidad y Reyes, presentado por el humorista vallisoletano Martín Luna.",
+      "url": "https://www.diariodevalladolid.es/valladolid/261119/288358/asi-navidad-valladolid-pregon-videomapping-cabalgatas.html",
+      "anadido": "2026-12-14"
+    },
+    {
+      "id": "2027-02-26-eden-serrano-carrion",
+      "titulo": "El Show de Edén Serrano",
+      "categoria": "humor",
+      "fecha_inicio": "2027-02-26",
+      "hora": "21:00",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Espectáculo de humor del cómico Edén Serrano en el Teatro Carrión.",
+      "precio": "desde 17,30 €",
+      "url": "https://ventaoficial.es/conciertos/valladolid/comedia/",
+      "anadido": "2026-12-14"
+    },
+    {
+      "id": "2027-02-21-hoy-no-estrenamos-carrion",
+      "titulo": "Hoy no estrenamos",
+      "categoria": "humor",
+      "fecha_inicio": "2027-02-21",
+      "lugar": "Teatro Carrión",
+      "descripcion": "Función de comedia en el Teatro Carrión, domingo 21 de febrero.",
+      "precio": "desde 23,80 €",
+      "url": "https://ventaoficial.es/conciertos/valladolid/comedia/",
+      "anadido": "2026-12-14"
     }
   ]
 }
