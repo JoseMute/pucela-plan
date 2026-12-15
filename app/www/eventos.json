@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T07:15:00+01:00",
+  "actualizado": "2026-12-15T07:20:00+01:00",
   "eventos": [
     {
       "id": "2026-10-03-vallatarde-vallanoche",
@@ -1785,6 +1785,30 @@
       "precio": "desde 23,80 €",
       "url": "https://ventaoficial.es/conciertos/valladolid/comedia/",
       "anadido": "2026-12-14"
+    },
+    {
+      "id": "2026-12-31-cotillon-nochevieja-moss-club",
+      "titulo": "Cotillón de Nochevieja en MÕSS CLUB (Bellagio)",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-31",
+      "fecha_fin": "2027-01-01",
+      "hora": "01:00",
+      "lugar": "MÕSS CLUB, avenida Ramón Pradera, Valladolid",
+      "descripcion": "Fiesta de fin de año de madrugada, hasta las 6:30, con catering, photocall y after incluidos en la entrada.",
+      "precio": "desde 55 €",
+      "url": "https://eventival.es/evento/cotillon-de-nochevieja-en-valladolid",
+      "anadido": "2026-12-15"
+    },
+    {
+      "id": "2026-12-31-cotillon-nochevieja-porta-caeli",
+      "titulo": "Cotillón de Nochevieja SBK en Porta Caeli",
+      "categoria": "fiestas",
+      "fecha_inicio": "2026-12-31",
+      "fecha_fin": "2027-01-01",
+      "lugar": "Sala Porta Caeli, Valladolid",
+      "descripcion": "Última fiesta del año con música SBK a cargo de DJ Ponce.",
+      "url": "https://www.tomaticket.es/es-es/entradas-cotillon-nochevieja-sbk-porta-caeli-valladolid",
+      "anadido": "2026-12-15"
     }
   ]
 }
